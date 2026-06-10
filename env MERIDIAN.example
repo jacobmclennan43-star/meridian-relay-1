@@ -1,0 +1,16 @@
+# ── Meridian Relay — Environment Variables ──────────────────
+# Copy this to .env for local dev
+# Set these exact variable names in Railway dashboard
+
+# Inbound security secret
+INBOUND_SECRET=meridian-secret-2026
+
+# Ringy — SID and Auth Token from your buyer
+RINGY_SID=iSufwr9kupovkgxpy7026shr8zq1wqlk
+RINGY_AUTH_TOKEN=umdoiwcolu5w4vbxf5x5i0gbfdlzg4da
+
+# Close.com — API key from Settings > API Keys
+CLOSE_API_KEY=
+
+# Port (Railway sets automatically)
+PORT=3000
